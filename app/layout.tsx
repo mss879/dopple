@@ -6,11 +6,11 @@ const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
   title: {
-    default: 'Dopple - Transform Your Customer Journey',
+    default: 'Dopple - AI-Powered Personalization for Shopping Visitors',
     template: '%s | Dopple'
   },
-  description: 'Revolutionize your customer experience with Dopple. Orchestrate personalized journeys, automate workflows, and drive engagement with our powerful platform.',
-  keywords: ['customer journey', 'workflow automation', 'personalization', 'customer engagement', 'marketing automation', 'email campaigns'],
+  description: 'Dopple uses advanced GenAI technology to personalize every shopping visitor experience. Transform browsers into buyers with intelligent, real-time personalization that adapts to each customer\'s unique preferences and behavior.',
+  keywords: ['GenAI personalization', 'AI shopping assistant', 'personalized shopping experience', 'AI visitor personalization', 'generative AI ecommerce', 'intelligent shopping recommendations', 'AI customer personalization', 'shopping visitor engagement', 'AI-powered retail', 'personalized customer journey'],
   authors: [{ name: 'Dopple Team' }],
   creator: 'Dopple',
   publisher: 'Dopple',
@@ -24,26 +24,17 @@ export const metadata: Metadata = {
     canonical: '/',
   },
   openGraph: {
-    title: 'Dopple - Transform Your Customer Journey',
-    description: 'Revolutionize your customer experience with Dopple. Orchestrate personalized journeys, automate workflows, and drive engagement.',
+    title: 'Dopple - AI-Powered Personalization for Shopping Visitors',
+    description: 'Transform your shopping experience with Dopple\'s GenAI system. Personalize every visitor interaction in real-time with intelligent AI that understands and adapts to customer preferences.',
     url: 'https://dopple.vercel.app',
     siteName: 'Dopple',
     locale: 'en_US',
     type: 'website',
-    images: [
-      {
-        url: '/image.png',
-        width: 1200,
-        height: 630,
-        alt: 'Dopple - Customer Journey Platform',
-      },
-    ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Dopple - Transform Your Customer Journey',
-    description: 'Revolutionize your customer experience with Dopple. Orchestrate personalized journeys, automate workflows, and drive engagement.',
-    images: ['/image.png'],
+    title: 'Dopple - AI-Powered Personalization for Shopping Visitors',
+    description: 'Transform your shopping experience with Dopple\'s GenAI system. Personalize every visitor interaction in real-time with intelligent AI.',
     creator: '@dopple',
   },
   robots: {
